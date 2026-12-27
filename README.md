@@ -4,3 +4,6 @@ My .NET interview practice
 - HelloWorld.cs
 - ReverseString.cs
 - Pratice.cs
+- EvenOdd.cs - Checks if a number is even or odd
+- Sum.cs - Adds two numbers
+- Factorial.cs - Finds factorial of a number
