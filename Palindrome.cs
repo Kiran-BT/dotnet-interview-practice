@@ -4,7 +4,7 @@ class Palindrome
 {
     static void Main()
     {
-        string name = "racecar";
+        string name = "madam";
         string reverse = "";
 
         for (int i = name.Length - 1; i >= 0; i--)
